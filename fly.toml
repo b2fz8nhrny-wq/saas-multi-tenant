@@ -1,0 +1,32 @@
+app            = "saas-multi-tenant"
+primary_region = "mia"  # Miami — latencia mínima desde México
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PHX_HOST        = "saas-multi-tenant.fly.dev"
+  MIX_ENV         = "prod"
+  SECRET_KEY_BASE = "runtime_secret"
+
+# FIX: formato v2 de Fly.io — [http_service] reemplaza [services]
+[http_service]
+  internal_port       = 4000
+  force_https         = true
+  auto_stop_machines  = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type       = "connections"
+    hard_limit = 5000
+    soft_limit = 3000
+
+[[vm]]
+  size   = "performance-2x"
+  memory = "2gb"
+
+# Postgres gestionado por Fly
+[[mounts]]
+  source      = "saas_pg_data"
+  destination = "/data"
