@@ -1,0 +1,9 @@
+Esta aplicación utiliza Ecto y EctoSQL (https://github.com/elixir-ecto/ecto),
+que es software bajo licencia Apache 2.0.
+Copyright (c) 2012 Plataformatec. Copyright (c) 2018 Ecto contributors.
+
+El texto completo de la licencia Apache 2.0 es idéntico al reproducido
+en Apache2_phoenix.txt, que se incluye en esta misma carpeta.
+
+NOTICE específico de Ecto:
+Ecto fue diseñado originalmente por José Valim y Eric Meadows-Jönsson.

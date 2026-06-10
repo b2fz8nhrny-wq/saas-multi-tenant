@@ -1,0 +1,92 @@
+================================================================================
+  AVISO DE DERECHOS DE AUTOR — SOFTWARE PROPIETARIO
+  PROPRIETARY SOFTWARE — COPYRIGHT NOTICE
+================================================================================
+
+Copyright (c) 2025 CDC S.A.S de C.V
+Todos los derechos reservados. All rights reserved.
+
+--------------------------------------------------------------------------------
+ESPAÑOL
+--------------------------------------------------------------------------------
+
+Este software y su documentación asociada (en adelante, el "Software") son
+propiedad exclusiva de CDC S.A.S de C.V (en adelante, el "Titular") y están
+protegidos por las leyes de derechos de autor de los Estados Unidos Mexicanos,
+por los tratados internacionales de propiedad intelectual ratificados por México
+—incluyendo el Convenio de Berna, el Tratado de la OMPI sobre Derecho de Autor
+(WCT) y el T-MEC— y por cualquier otra ley aplicable.
+
+QUEDA ESTRICTAMENTE PROHIBIDO, sin la autorización previa y por escrito del
+Titular:
+
+  1. Reproducir, copiar, modificar o crear obras derivadas del Software, en
+     todo o en parte.
+  2. Distribuir, sublicenciar, arrendar, vender, transferir o de cualquier
+     otra forma poner el Software a disposición de terceros.
+  3. Descompilar, desensamblar, aplicar ingeniería inversa o intentar obtener
+     el código fuente del Software cuando se distribuya únicamente en forma
+     compilada o de objeto.
+  4. Eliminar, alterar u ocultar cualquier aviso de derechos de autor, marcas
+     comerciales u otros avisos de propiedad contenidos en el Software.
+
+El Software se proporciona EXCLUSIVAMENTE para uso interno autorizado por el
+Titular. Cualquier uso no autorizado constituirá una violación de los derechos
+de propiedad intelectual del Titular y podrá dar lugar a acciones civiles y/o
+penales conforme a la legislación aplicable.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL" PARA LOS USUARIOS AUTORIZADOS. EL
+TITULAR NO OTORGA GARANTÍA ALGUNA, EXPRESA O IMPLÍCITA, RESPECTO AL SOFTWARE,
+INCLUYENDO, SIN LIMITACIÓN, GARANTÍAS DE COMERCIABILIDAD, ADECUACIÓN PARA UN
+FIN PARTICULAR O NO INFRACCIÓN.
+
+--------------------------------------------------------------------------------
+ENGLISH
+--------------------------------------------------------------------------------
+
+This software and its associated documentation (the "Software") are the
+exclusive property of CDC S.A.S de C.V (the "Owner") and are protected by the
+copyright laws of the United Mexican States, by applicable international
+intellectual property treaties — including the Berne Convention, the WIPO
+Copyright Treaty (WCT), and the USMCA — and by any other applicable law.
+
+It is STRICTLY PROHIBITED, without the prior written authorization of the Owner:
+
+  1. To reproduce, copy, modify, or create derivative works of the Software,
+     in whole or in part.
+  2. To distribute, sublicense, lease, sell, transfer, or otherwise make the
+     Software available to third parties.
+  3. To decompile, disassemble, reverse-engineer, or attempt to derive the
+     source code of the Software when distributed solely in compiled or object
+     form.
+  4. To remove, alter, or obscure any copyright notices, trademarks, or other
+     proprietary notices contained in the Software.
+
+The Software is provided SOLELY for internal use as authorized by the Owner.
+Any unauthorized use shall constitute a violation of the Owner's intellectual
+property rights and may give rise to civil and/or criminal action under
+applicable law.
+
+THE SOFTWARE IS PROVIDED "AS IS" FOR AUTHORIZED USERS. THE OWNER MAKES NO
+WARRANTY, EXPRESS OR IMPLIED, REGARDING THE SOFTWARE, INCLUDING, WITHOUT
+LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+OR NON-INFRINGEMENT.
+
+--------------------------------------------------------------------------------
+THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+
+This Software incorporates third-party open-source components. Their respective
+copyright notices and license texts are located in the LICENSES/ directory at
+the root of this repository. Those components are NOT covered by this proprietary
+license and retain their original licenses as specified therein.
+
+--------------------------------------------------------------------------------
+CONTACT
+--------------------------------------------------------------------------------
+
+Para consultas sobre licenciamiento / For licensing inquiries:
+  CDC S.A.S de C.V
+  [PLACEHOLDER — completar con dirección, correo y teléfono oficiales]
+
+================================================================================

@@ -1,0 +1,6 @@
+Esta aplicación utiliza bcrypt_elixir (https://github.com/riverrun/bcrypt_elixir),
+que es software bajo licencia Apache 2.0.
+Copyright (c) 2014 Hunter Morris.
+
+El texto completo de la licencia Apache 2.0 es idéntico al reproducido
+en Apache2_phoenix.txt, que se incluye en esta misma carpeta.

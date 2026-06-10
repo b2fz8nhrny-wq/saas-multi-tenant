@@ -1,0 +1,11 @@
+Esta aplicación utiliza el lenguaje Elixir (https://elixir-lang.org),
+que es software bajo licencia Apache 2.0.
+Copyright (c) 2012 Plataformatec. Copyright (c) 2021 The Elixir Team.
+
+El texto completo de la licencia Apache 2.0 es idéntico al reproducido
+en Apache2_phoenix.txt, que se incluye en esta misma carpeta.
+
+NOTICE específico de Elixir:
+Elixir fue creado originalmente por José Valim y Plataformatec.
+A partir de 2021 es mantenido por The Elixir Team.
+El proyecto se distribuye bajo Apache License, Version 2.0.
